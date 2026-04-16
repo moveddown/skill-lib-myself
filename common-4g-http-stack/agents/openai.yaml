@@ -1,0 +1,4 @@
+interface:
+  display_name: "4G 公共层稳定栈"
+  short_description: "公司验证4G公共层、移植边界、排障顺序与修改约束参考"
+  default_prompt: "使用 $common-4g-http-stack 先判断当前 4G 问题属于移植、收包、组包、参数还是主状态机层。"

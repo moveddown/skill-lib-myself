@@ -1,0 +1,4 @@
+interface:
+  display_name: "嵌入式统一心跳架构"
+  short_description: "嵌入式统一心跳架构、tick-task分层与低功耗切拍模板"
+  default_prompt: "使用 $embedded-heartbeat-architecture 为当前工程整理统一时间基、tick/task/irq 分层和模块接入方式。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用 LED 控制器"
+  short_description: "嵌入式LED灯控模块架构设计、重构迁移与模板参考规范"
+  default_prompt: "使用 $common-led-controller 设计或重构一个非阻塞的嵌入式 LED 灯控模块。"
