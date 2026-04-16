@@ -1,0 +1,4 @@
+interface:
+  display_name: "CW32L010 引脚检查"
+  short_description: "CW32L010 文字引脚映射审查、冲突检查与推荐替代方案"
+  default_prompt: "使用 $cw32l010-pin-check 审查这份 CW32L010 引脚映射，输出结论、问题列表、1 组推荐替代和配置方向。"

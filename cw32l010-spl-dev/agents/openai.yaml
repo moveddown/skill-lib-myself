@@ -1,0 +1,4 @@
+interface:
+  display_name: "CW32L010 SPL 开发"
+  short_description: "使用本地 CW32L010 手册、SPL 头文件和例程处理引脚、时钟和外设问题"
+  default_prompt: "优先使用本地 CW32L010 资料包。遇到引脚复用、封装引脚和电气限制问题时先看数据手册；遇到外设工作流程、寄存器和中断问题时先看用户手册，再看 SPL 头文件、源码和例程。不要在未核对 CW32L010 资料时套用通用 STM32 经验。"

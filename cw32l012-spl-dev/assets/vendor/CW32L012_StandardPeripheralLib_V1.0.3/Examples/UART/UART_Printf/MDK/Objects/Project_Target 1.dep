@@ -1,0 +1,63 @@
+Dependencies for Project 'Project', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 5060528::V5.06 update 5 (build 528)::ARMCC
+F (..\..\..\..\IDEsupport\MDK\startup_cw32l012.s)(0x68F04A07)(--cpu Cortex-M0+ -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include--pd "__UVISION_VERSION SETA 543" --pd "_RTE_ SETA 1"--list .\listings\startup_cw32l012.lst --xref -o .\objects\startup_cw32l012.o --depend .\objects\startup_cw32l012.d)
+F (..\..\..\..\Libraries\src\system_cw32l012.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\system_cw32l012.o --omf_browse .\objects\system_cw32l012.crf --depend .\objects\system_cw32l012.d)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)
+F (..\USER\src\main.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\USER\inc\main.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012_sysctrl.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)
+F (..\USER\src\interrupts_cw32l012.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\interrupts_cw32l012.o --omf_browse .\objects\interrupts_cw32l012.crf --depend .\objects\interrupts_cw32l012.d)
+I (..\USER\src\..\inc\main.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012_sysctrl.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)
+F (..\..\..\..\Libraries\src\cw32l012_sysctrl.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\cw32l012_sysctrl.o --omf_browse .\objects\cw32l012_sysctrl.crf --depend .\objects\cw32l012_sysctrl.d)
+I (..\..\..\..\Libraries\inc\cw32l012_sysctrl.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)
+F (..\..\..\..\Libraries\src\cw32l012_uart.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\cw32l012_uart.o --omf_browse .\objects\cw32l012_uart.crf --depend .\objects\cw32l012_uart.d)
+I (..\..\..\..\Libraries\inc\cw32l012_uart.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)
+F (..\..\..\..\Libraries\src\cw32l012_gpio.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\cw32l012_gpio.o --omf_browse .\objects\cw32l012_gpio.crf --depend .\objects\cw32l012_gpio.d)
+I (..\..\..\..\Libraries\inc\cw32l012_gpio.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)
+F (..\readme.txt)(0x68F04A07)()
+F (..\..\..\..\StartKit_Board\cw32l012_startkit.c)(0x68F04A07)(--c99 -c --cpu Cortex-M0+ -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ..\..\..\..\IDEsupport\MDK -I ..\..\..\..\Libraries\inc -I ..\..\..\..\StartKit_Board -I ..\USER\inc-I.\RTE\_Target_1-IC:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include-IC:\Keil_v5\ARM\PACK\WHXY\CW32L012_DFP\1.0.2\Device\Include-D__UVISION_VERSION="543" -D_RTE_-o .\objects\cw32l012_startkit.o --omf_browse .\objects\cw32l012_startkit.crf --depend .\objects\cw32l012_startkit.d)
+I (..\..\..\..\StartKit_Board\cw32l012_startkit.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x588B8344)
+I (..\..\..\..\Libraries\inc\cw32l012_gpio.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\system_cw32l012.h)(0x68F04A07)
+I (..\..\..\..\Libraries\inc\cw32l012.h)(0x68F04A07)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h)(0x69AE7891)
+I (C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h)(0x69AE7891)

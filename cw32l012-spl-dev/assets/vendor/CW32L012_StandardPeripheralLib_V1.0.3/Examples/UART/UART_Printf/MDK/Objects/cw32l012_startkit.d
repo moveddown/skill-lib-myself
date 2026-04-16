@@ -1,0 +1,10 @@
+.\objects\cw32l012_startkit.o: ..\..\..\..\StartKit_Board\cw32l012_startkit.c
+.\objects\cw32l012_startkit.o: ..\..\..\..\StartKit_Board\cw32l012_startkit.h
+.\objects\cw32l012_startkit.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\cw32l012_startkit.o: ..\..\..\..\Libraries\inc\cw32l012_gpio.h
+.\objects\cw32l012_startkit.o: ..\..\..\..\Libraries\inc\system_cw32l012.h
+.\objects\cw32l012_startkit.o: ..\..\..\..\Libraries\inc\cw32l012.h
+.\objects\cw32l012_startkit.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\cw32l012_startkit.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\cw32l012_startkit.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\cw32l012_startkit.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h

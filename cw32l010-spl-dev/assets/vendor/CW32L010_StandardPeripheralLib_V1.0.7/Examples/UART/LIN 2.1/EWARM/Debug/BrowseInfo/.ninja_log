@@ -1,0 +1,27 @@
+# ninja log v5
+5	200	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/User/interrupts_cw32l010.xcl	4c6ed2eba82007c7
+1	216	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_uart.xcl	63b06f260ac3eb00
+23	221	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_sysctrl.xcl	5607557b4c908740
+26	226	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/User/main.xcl	541e3cd29ddee55a
+14	244	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/User/lin.xcl	57b71e262839f73e
+227	267	7371137275835934	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/User/interrupts_cw32l010.pbi	888b3dccc4e33bf0
+9	292	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Startup/system_cw32l010.xcl	2c442696e11025f
+201	329	7371137270000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_gpio.xcl	d221ced5101ff429
+222	426	7371137277450579	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_sysctrl.pbi	184352029d74def0
+244	440	7371137277585767	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/User/lin.pbi	f028e761ae695454
+268	447	7371137277660916	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/User/main.pbi	5181f8b7dee8efd
+217	453	7371137277712720	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_uart.pbi	e27669d25af3e37a
+293	458	7371137277762756	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Startup/system_cw32l010.pbi	3094fec327c659ad
+330	492	7371137278088169	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_gpio.pbi	fa75ab432a6e1154
+448	496	7371137278143389	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project_part2.pbi	66e3e02f9c975a71
+459	528	7371137278486283	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project_part1.pbi	e38efdfd2f94c54d
+493	573	7371137278939146	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project_part0.pbi	ef59a0d7c53bccdc
+574	654	7371137279759217	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project.pbd	2165924dfaefd47
+655	1224	7371137285163022	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project.pbw	b2b0c85d57fded6c
+11	73	7371139941765597	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project_part1.pbi	e808e80cdbff522b
+6	83	7371139941860631	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project_part2.pbi	90f7a9641d420bd6
+1	134	7371139940000000	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_gtim.xcl	ea85baa770b178d6
+136	266	7371139943676540	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/Driver/cw32l010_gtim.pbi	dd8e595f61c28a9d
+266	347	7371139944512563	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project_part0.pbi	925436d35b0a16e5
+348	427	7371139945309413	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project.pbd	2165924dfaefd47
+428	1010	7371139950941829	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/BrowseInfo/project.pbw	b2b0c85d57fded6c

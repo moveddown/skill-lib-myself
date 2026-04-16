@@ -1,0 +1,4 @@
+interface:
+  display_name: "CW32L012 SPL 开发"
+  short_description: "CW32L012 本地手册、SPL 与例程资料查阅与开发参考"
+  default_prompt: "使用 $cw32l012-spl-dev 处理这份 CW32L012 开发任务，优先结合本地手册、SPL 和官方例程给出结论。"

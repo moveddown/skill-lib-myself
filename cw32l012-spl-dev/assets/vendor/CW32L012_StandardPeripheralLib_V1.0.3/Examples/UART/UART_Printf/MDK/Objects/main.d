@@ -1,0 +1,9 @@
+.\objects\main.o: ..\USER\src\main.c
+.\objects\main.o: ..\USER\inc\main.h
+.\objects\main.o: ..\..\..\..\Libraries\inc\cw32l012_sysctrl.h
+.\objects\main.o: ..\..\..\..\Libraries\inc\system_cw32l012.h
+.\objects\main.o: ..\..\..\..\Libraries\inc\cw32l012.h
+.\objects\main.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\core_cm0plus.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\main.o: C:\Keil_v5\ARM\PACK\ARM\CMSIS\6.3.0\CMSIS\Core\Include\cmsis_compiler.h

@@ -1,0 +1,20 @@
+# ninja log v5
+8	46	7371137263427290	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Startup/startup_cw32l010.o	617c9acb11180f01
+24	330	7371137266346696	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/User/interrupts_cw32l010.o	24db9346d96da3c
+14	358	7371137266606817	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_gpio.o	f4f4f8a7b36e9f0
+19	403	7371137267041491	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/User/main.o	852af2e0dedb93bc
+1	443	7371137267451547	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_sysctrl.o	2709c28ae4ea69cb
+31	447	7371137267471552	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Startup/system_cw32l010.o	54f1224b8eff8ba9
+47	497	7371137268013765	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_uart.o	8a382d9b7117ef2
+333	528	7371137268327117	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/User/lin.o	88ca9470b9507585
+19	46	7371139916639677	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Startup/startup_cw32l010.o	617c9acb11180f01
+29	150	7371139917657785	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/User/interrupts_cw32l010.o	24db9346d96da3c
+47	211	7371139918273156	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Startup/system_cw32l010.o	54f1224b8eff8ba9
+14	226	7371139918363138	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_gpio.o	f4f4f8a7b36e9f0
+24	264	7371139918786577	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/User/lin.o	88ca9470b9507585
+34	341	7371139919556879	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_sysctrl.o	2709c28ae4ea69cb
+151	351	7371139919606583	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_uart.o	8a382d9b7117ef2
+212	368	7371139919839402	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/User/main.o	852af2e0dedb93bc
+7	387	7371139919959407	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Obj/Driver/cw32l010_gtim.o	9a7a8f7be637372c
+388	462	7371139920782862	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Exe/Project.out	fedb49ec9e903088
+464	529	7371139921511925	D:/gitproj/Examples/UART/LIN 2.1/EWARM/Debug/Exe/project.hex	1189951ad7c805c0

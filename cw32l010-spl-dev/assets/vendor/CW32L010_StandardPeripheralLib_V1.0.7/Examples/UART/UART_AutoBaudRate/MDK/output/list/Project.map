@@ -1,0 +1,576 @@
+Component: Arm Compiler for Embedded 6.24 Tool: armlink [5f371500]
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/division.s                       0x00000000   Number         0  aeabi_sdiv.o ABSOLUTE
+    ../clib/division.s                       0x00000000   Number         0  aeabi_sdiv_div0.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uidiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uldiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uidiv_div0.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  idiv_div0.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  idiv0.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llshl.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llushr.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llsshr.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfa.o ABSOLUTE
+    ../clib/microlib/stdio/streams.c         0x00000000   Number         0  stdout.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusefp.o ABSOLUTE
+    ../fplib/microlib/f2d.c                  0x00000000   Number         0  f2d.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  fadd.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  dadd.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  fdiv.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  fepilogue.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  depilogue.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  ffixi.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixi.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixul.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  fflti.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  ffltui.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  fmul.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  dmul.o ABSOLUTE
+    ..\..\..\..\IDEsupport\MDK\startup_cw32l010.s 0x00000000   Number         0  startup_cw32l010.o ABSOLUTE
+    cdrcmple.s                               0x00000000   Number         0  cdrcmple.o ABSOLUTE
+    cw32l010_gpio.c                          0x00000000   Number         0  cw32l010_gpio.o ABSOLUTE
+    cw32l010_gtim.c                          0x00000000   Number         0  cw32l010_gtim.o ABSOLUTE
+    cw32l010_sysctrl.c                       0x00000000   Number         0  cw32l010_sysctrl.o ABSOLUTE
+    cw32l010_uart.c                          0x00000000   Number         0  cw32l010_uart.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    interrupts_cw32l010.c                    0x00000000   Number         0  interrupts_cw32l010.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    retarget.c                               0x00000000   Number         0  retarget.o ABSOLUTE
+    system_cw32l010.c                        0x00000000   Number         0  system_cw32l010.o ABSOLUTE
+    RESET                                    0x00000000   Section      192  startup_cw32l010.o(RESET)
+    .ARM.Collect$$$$00000000                 0x000000c0   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x000000c0   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x000000c4   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x000000c8   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x000000c8   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x000000c8   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    __lit__00000000                          0x000000d0   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .ARM.Collect$$$$0000000D                 0x000000d0   Section        0  entry10a.o(.ARM.Collect$$$$0000000D)
+    .ARM.Collect$$$$0000000F                 0x000000d0   Section        0  entry11a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00002712                 0x000000d0   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    .text                                    0x000000d4   Section       40  startup_cw32l010.o(.text)
+    .text                                    0x000000fc   Section        0  uldiv.o(.text)
+    .text                                    0x0000015c   Section        0  fadd.o(.text)
+    .text                                    0x0000020e   Section        0  fmul.o(.text)
+    .text                                    0x00000288   Section        0  fdiv.o(.text)
+    .text                                    0x00000304   Section        0  dadd.o(.text)
+    .text                                    0x00000468   Section        0  fflti.o(.text)
+    .text                                    0x0000047e   Section        0  ffltui.o(.text)
+    .text                                    0x0000048c   Section        0  ffixi.o(.text)
+    .text                                    0x000004c0   Section        0  dfixi.o(.text)
+    .text                                    0x00000508   Section        0  f2d.o(.text)
+    .text                                    0x00000530   Section        0  uidiv_div0.o(.text)
+    .text                                    0x0000056e   Section        0  llshl.o(.text)
+    .text                                    0x0000058e   Section        0  llushr.o(.text)
+    .text                                    0x000005b0   Section        0  llsshr.o(.text)
+    .text                                    0x000005d6   Section        0  iusefp.o(.text)
+    .text                                    0x000005d6   Section        0  fepilogue.o(.text)
+    .text                                    0x00000658   Section        0  depilogue.o(.text)
+    .text                                    0x00000718   Section        0  dmul.o(.text)
+    .text                                    0x000007e8   Section        0  ddiv.o(.text)
+    .text                                    0x000008d8   Section        0  dfixul.o(.text)
+    .text                                    0x00000918   Section       40  cdrcmple.o(.text)
+    .text                                    0x00000940   Section       48  init.o(.text)
+    [Anonymous Symbol]                       0x00000970   Section        0  interrupts_cw32l010.o(.text.ADC_IRQHandler)
+    [Anonymous Symbol]                       0x00000972   Section        0  interrupts_cw32l010.o(.text.ATIM_IRQHandler)
+    [Anonymous Symbol]                       0x00000974   Section        0  main.o(.text.AutoBaudRate)
+    __arm_cp.6_0                             0x000009f4   Number         4  main.o(.text.AutoBaudRate)
+    __arm_cp.6_1                             0x000009f8   Number         4  main.o(.text.AutoBaudRate)
+    __arm_cp.6_2                             0x000009fc   Number         4  main.o(.text.AutoBaudRate)
+    [Anonymous Symbol]                       0x00000a00   Section        0  interrupts_cw32l010.o(.text.BTIM1_IRQHandler)
+    [Anonymous Symbol]                       0x00000a02   Section        0  interrupts_cw32l010.o(.text.BTIM2_IRQHandler)
+    [Anonymous Symbol]                       0x00000a04   Section        0  interrupts_cw32l010.o(.text.BTIM3_IRQHandler)
+    [Anonymous Symbol]                       0x00000a06   Section        0  interrupts_cw32l010.o(.text.CLKFAULT_IRQHandler)
+    [Anonymous Symbol]                       0x00000a08   Section        0  interrupts_cw32l010.o(.text.FLASHRAM_IRQHandler)
+    [Anonymous Symbol]                       0x00000a0a   Section        0  interrupts_cw32l010.o(.text.GPIOA_IRQHandler)
+    [Anonymous Symbol]                       0x00000a0c   Section        0  interrupts_cw32l010.o(.text.GPIOB_IRQHandler)
+    [Anonymous Symbol]                       0x00000a10   Section        0  main.o(.text.GPIO_Configuration)
+    __arm_cp.2_1                             0x00000a70   Number         4  main.o(.text.GPIO_Configuration)
+    [Anonymous Symbol]                       0x00000a74   Section        0  cw32l010_gpio.o(.text.GPIO_Init)
+    __arm_cp.0_0                             0x00000b98   Number         4  cw32l010_gpio.o(.text.GPIO_Init)
+    __arm_cp.0_2                             0x00000b9c   Number         4  cw32l010_gpio.o(.text.GPIO_Init)
+    __arm_cp.0_3                             0x00000ba0   Number         4  cw32l010_gpio.o(.text.GPIO_Init)
+    [Anonymous Symbol]                       0x00000ba4   Section        0  cw32l010_gpio.o(.text.GPIO_WritePin)
+    [Anonymous Symbol]                       0x00000bd0   Section        0  interrupts_cw32l010.o(.text.GTIM1_IRQHandler)
+    [Anonymous Symbol]                       0x00000bd4   Section        0  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_1                             0x00000c40   Number         4  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_2                             0x00000c44   Number         4  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_3                             0x00000c48   Number         4  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_4                             0x00000c4c   Number         4  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_5                             0x00000c50   Number         4  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_6                             0x00000c54   Number         4  main.o(.text.GTIM_Configuration)
+    __arm_cp.4_7                             0x00000c58   Number         4  main.o(.text.GTIM_Configuration)
+    [Anonymous Symbol]                       0x00000c5c   Section        0  interrupts_cw32l010.o(.text.HardFault_Handler)
+    [Anonymous Symbol]                       0x00000c60   Section        0  interrupts_cw32l010.o(.text.I2C1_IRQHandler)
+    [Anonymous Symbol]                       0x00000c62   Section        0  interrupts_cw32l010.o(.text.LPTIM_IRQHandler)
+    [Anonymous Symbol]                       0x00000c64   Section        0  interrupts_cw32l010.o(.text.LVD_IRQHandler)
+    [Anonymous Symbol]                       0x00000c66   Section        0  interrupts_cw32l010.o(.text.NMI_Handler)
+    [Anonymous Symbol]                       0x00000c68   Section        0  main.o(.text.NVIC_Configuration)
+    [Anonymous Symbol]                       0x00000c80   Section        0  interrupts_cw32l010.o(.text.PendSV_Handler)
+    [Anonymous Symbol]                       0x00000c82   Section        0  main.o(.text.RCC_Configuration)
+    [Anonymous Symbol]                       0x00000ca4   Section        0  interrupts_cw32l010.o(.text.RTC_IRQHandler)
+    [Anonymous Symbol]                       0x00000ca6   Section        0  interrupts_cw32l010.o(.text.SPI1_IRQHandler)
+    [Anonymous Symbol]                       0x00000ca8   Section        0  interrupts_cw32l010.o(.text.SVC_Handler)
+    [Anonymous Symbol]                       0x00000cac   Section        0  cw32l010_sysctrl.o(.text.SYSCTRL_AHBPeriphClk_Enable)
+    __arm_cp.28_1                            0x00000d04   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_AHBPeriphClk_Enable)
+    __arm_cp.28_2                            0x00000d08   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_AHBPeriphClk_Enable)
+    [Anonymous Symbol]                       0x00000d0c   Section        0  cw32l010_sysctrl.o(.text.SYSCTRL_APBPeriphClk_Enable1)
+    __arm_cp.29_1                            0x00000d64   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_APBPeriphClk_Enable1)
+    __arm_cp.29_2                            0x00000d68   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_APBPeriphClk_Enable1)
+    __arm_cp.29_3                            0x00000d6c   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_APBPeriphClk_Enable1)
+    [Anonymous Symbol]                       0x00000d70   Section        0  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_0                            0x00000ed4   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_1                            0x00000ed8   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_2                            0x00000edc   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_3                            0x00000ee0   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_4                            0x00000ee4   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_8                            0x00000ee8   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    __arm_cp.12_9                            0x00000eec   Number         4  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    [Anonymous Symbol]                       0x00000ef0   Section        0  interrupts_cw32l010.o(.text.SYSCTRL_IRQHandler)
+    [Anonymous Symbol]                       0x00000ef4   Section        0  system_cw32l010.o(.text.SystemCoreClockUpdate)
+    __arm_cp.0_0                             0x00000efc   Number         4  system_cw32l010.o(.text.SystemCoreClockUpdate)
+    __arm_cp.0_1                             0x00000f00   Number         4  system_cw32l010.o(.text.SystemCoreClockUpdate)
+    [Anonymous Symbol]                       0x00000f04   Section        0  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_0                             0x00000f34   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_1                             0x00000f38   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_2                             0x00000f3c   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_3                             0x00000f40   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_4                             0x00000f44   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_5                             0x00000f48   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_6                             0x00000f4c   Number         4  system_cw32l010.o(.text.SystemInit)
+    __arm_cp.1_7                             0x00000f50   Number         4  system_cw32l010.o(.text.SystemInit)
+    [Anonymous Symbol]                       0x00000f54   Section        0  interrupts_cw32l010.o(.text.UART1_IRQHandler)
+    [Anonymous Symbol]                       0x00000f58   Section        0  interrupts_cw32l010.o(.text.UART2_IRQHandler)
+    [Anonymous Symbol]                       0x00000f90   Section        0  cw32l010_uart.o(.text.UART_ClearITPendingBit)
+    __arm_cp.14_3                            0x00000ff0   Number         4  cw32l010_uart.o(.text.UART_ClearITPendingBit)
+    [Anonymous Symbol]                       0x00000ff4   Section        0  main.o(.text.UART_Configuration)
+    __arm_cp.3_0                             0x0000102c   Number         4  main.o(.text.UART_Configuration)
+    [Anonymous Symbol]                       0x00001030   Section        0  cw32l010_uart.o(.text.UART_GetFlagStatus)
+    [Anonymous Symbol]                       0x00001090   Section        0  cw32l010_uart.o(.text.UART_GetITStatus)
+    [Anonymous Symbol]                       0x000010f4   Section        0  cw32l010_uart.o(.text.UART_ITConfig)
+    __arm_cp.12_0                            0x00001194   Number         4  cw32l010_uart.o(.text.UART_ITConfig)
+    __arm_cp.12_1                            0x00001198   Number         4  cw32l010_uart.o(.text.UART_ITConfig)
+    __arm_cp.12_2                            0x0000119c   Number         4  cw32l010_uart.o(.text.UART_ITConfig)
+    __arm_cp.12_3                            0x000011a0   Number         4  cw32l010_uart.o(.text.UART_ITConfig)
+    [Anonymous Symbol]                       0x000011a4   Section        0  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_3                             0x00001558   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_4                             0x0000155c   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_5                             0x00001560   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_6                             0x00001564   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_7                             0x00001568   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_8                             0x0000156c   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_9                             0x00001570   Number         4  cw32l010_uart.o(.text.UART_Init)
+    __arm_cp.6_10                            0x00001574   Number         4  cw32l010_uart.o(.text.UART_Init)
+    [Anonymous Symbol]                       0x00001578   Section        0  cw32l010_uart.o(.text.UART_ReceiveData_8bit)
+    __arm_cp.5_0                             0x000015a8   Number         4  cw32l010_uart.o(.text.UART_ReceiveData_8bit)
+    __arm_cp.5_1                             0x000015ac   Number         4  cw32l010_uart.o(.text.UART_ReceiveData_8bit)
+    __arm_cp.5_2                             0x000015b0   Number         4  cw32l010_uart.o(.text.UART_ReceiveData_8bit)
+    [Anonymous Symbol]                       0x000015b4   Section        0  cw32l010_uart.o(.text.UART_SendData_8bit)
+    __arm_cp.1_0                             0x00001600   Number         4  cw32l010_uart.o(.text.UART_SendData_8bit)
+    __arm_cp.1_2                             0x00001604   Number         4  cw32l010_uart.o(.text.UART_SendData_8bit)
+    [Anonymous Symbol]                       0x00001608   Section        0  interrupts_cw32l010.o(.text.VC1_IRQHandler)
+    [Anonymous Symbol]                       0x0000160a   Section        0  interrupts_cw32l010.o(.text.VC2_IRQHandler)
+    [Anonymous Symbol]                       0x0000160c   Section        0  interrupts_cw32l010.o(.text.WDT_IRQHandler)
+    __NVIC_EnableIRQ                         0x00001611   Thumb Code    40  main.o(.text.__NVIC_EnableIRQ)
+    [Anonymous Symbol]                       0x00001610   Section        0  main.o(.text.__NVIC_EnableIRQ)
+    __arm_cp.8_0                             0x00001638   Number         4  main.o(.text.__NVIC_EnableIRQ)
+    __NVIC_SetPriority                       0x0000163d   Thumb Code   124  main.o(.text.__NVIC_SetPriority)
+    [Anonymous Symbol]                       0x0000163c   Section        0  main.o(.text.__NVIC_SetPriority)
+    __arm_cp.7_0                             0x000016b8   Number         4  main.o(.text.__NVIC_SetPriority)
+    __arm_cp.7_1                             0x000016bc   Number         4  main.o(.text.__NVIC_SetPriority)
+    [Anonymous Symbol]                       0x000016c0   Section        0  main.o(.text.__retarget_putchar)
+    [Anonymous Symbol]                       0x000016e8   Section        0  main.o(.text.assert_failed)
+    [Anonymous Symbol]                       0x000016f2   Section        0  retarget.o(.text.fputc)
+    [Anonymous Symbol]                       0x00001704   Section        0  main.o(.text.main)
+    __arm_cp.0_0                             0x00001754   Number         4  main.o(.text.main)
+    __arm_cp.0_1                             0x00001758   Number         4  main.o(.text.main)
+    __arm_cp.0_2                             0x0000175c   Number         4  main.o(.text.main)
+    __arm_cp.0_3                             0x00001760   Number         4  main.o(.text.main)
+    __arm_cp.0_4                             0x00001764   Number         4  main.o(.text.main)
+    i.__0printf                              0x00001768   Section        0  printfa.o(i.__0printf)
+    i.__ARM_clz                              0x00001788   Section        0  depilogue.o(i.__ARM_clz)
+    i.__scatterload_copy                     0x000017b6   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x000017c4   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x000017c6   Section       14  handlers.o(i.__scatterload_zeroinit)
+    _fp_digits                               0x000017d5   Thumb Code   344  printfa.o(i._fp_digits)
+    i._fp_digits                             0x000017d4   Section        0  printfa.o(i._fp_digits)
+    _printf_core                             0x00001949   Thumb Code  1754  printfa.o(i._printf_core)
+    i._printf_core                           0x00001948   Section        0  printfa.o(i._printf_core)
+    _printf_post_padding                     0x00002035   Thumb Code    32  printfa.o(i._printf_post_padding)
+    i._printf_post_padding                   0x00002034   Section        0  printfa.o(i._printf_post_padding)
+    _printf_pre_padding                      0x00002055   Thumb Code    44  printfa.o(i._printf_pre_padding)
+    i._printf_pre_padding                    0x00002054   Section        0  printfa.o(i._printf_pre_padding)
+    [Anonymous Symbol]                       0x00002080   Section        0  main.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x000020d6   Section        0  cw32l010_sysctrl.o(.rodata.str1.1)
+    [Anonymous Symbol]                       0x00002103   Section        0  cw32l010_uart.o(.rodata.str1.1)
+    .data                                    0x20000000   Section        4  stdout.o(.data)
+    STACK                                    0x20000008   Section     1024  startup_cw32l010.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv3M$S$PE$A:L22$X:L11$S22$IEEE1$IW$~IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$ROPI$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __Vectors                                0x00000000   Data           0  startup_cw32l010.o(RESET)
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_End                            0x000000c0   Data           0  startup_cw32l010.o(RESET)
+    __Vectors_Size                           0x000000c0   Number         0  startup_cw32l010.o ABSOLUTE
+    __main                                   0x000000c1   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x000000c1   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x000000c5   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x000000c9   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x000000c9   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x000000c9   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x000000c9   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_final_cpp                           0x000000d1   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000D)
+    __rt_final_exit                          0x000000d1   Thumb Code     0  entry11a.o(.ARM.Collect$$$$0000000F)
+    Reset_Handler                            0x000000d5   Thumb Code    14  startup_cw32l010.o(.text)
+    SysTick_Handler                          0x000000eb   Thumb Code     2  startup_cw32l010.o(.text)
+    __aeabi_uldivmod                         0x000000fd   Thumb Code    96  uldiv.o(.text)
+    __aeabi_fadd                             0x0000015d   Thumb Code   162  fadd.o(.text)
+    __aeabi_fsub                             0x000001ff   Thumb Code     8  fadd.o(.text)
+    __aeabi_frsub                            0x00000207   Thumb Code     8  fadd.o(.text)
+    __aeabi_fmul                             0x0000020f   Thumb Code   122  fmul.o(.text)
+    __aeabi_fdiv                             0x00000289   Thumb Code   124  fdiv.o(.text)
+    __aeabi_dadd                             0x00000305   Thumb Code   328  dadd.o(.text)
+    __aeabi_dsub                             0x0000044d   Thumb Code    12  dadd.o(.text)
+    __aeabi_drsub                            0x00000459   Thumb Code    12  dadd.o(.text)
+    __aeabi_i2f                              0x00000469   Thumb Code    22  fflti.o(.text)
+    __aeabi_ui2f                             0x0000047f   Thumb Code    14  ffltui.o(.text)
+    __aeabi_f2iz                             0x0000048d   Thumb Code    50  ffixi.o(.text)
+    __aeabi_d2iz                             0x000004c1   Thumb Code    62  dfixi.o(.text)
+    __aeabi_f2d                              0x00000509   Thumb Code    40  f2d.o(.text)
+    __aeabi_uidiv                            0x00000531   Thumb Code     0  uidiv_div0.o(.text)
+    __aeabi_uidivmod                         0x00000531   Thumb Code    62  uidiv_div0.o(.text)
+    __aeabi_llsl                             0x0000056f   Thumb Code    32  llshl.o(.text)
+    _ll_shift_l                              0x0000056f   Thumb Code     0  llshl.o(.text)
+    __aeabi_llsr                             0x0000058f   Thumb Code    34  llushr.o(.text)
+    _ll_ushift_r                             0x0000058f   Thumb Code     0  llushr.o(.text)
+    __aeabi_lasr                             0x000005b1   Thumb Code    38  llsshr.o(.text)
+    _ll_sshift_r                             0x000005b1   Thumb Code     0  llsshr.o(.text)
+    __I$use$fp                               0x000005d7   Thumb Code     0  iusefp.o(.text)
+    _float_round                             0x000005d7   Thumb Code    16  fepilogue.o(.text)
+    _float_epilogue                          0x000005e7   Thumb Code   114  fepilogue.o(.text)
+    _double_round                            0x00000659   Thumb Code    26  depilogue.o(.text)
+    _double_epilogue                         0x00000673   Thumb Code   164  depilogue.o(.text)
+    __aeabi_dmul                             0x00000719   Thumb Code   202  dmul.o(.text)
+    __aeabi_ddiv                             0x000007e9   Thumb Code   234  ddiv.o(.text)
+    __aeabi_d2ulz                            0x000008d9   Thumb Code    54  dfixul.o(.text)
+    __aeabi_cdrcmple                         0x00000919   Thumb Code    38  cdrcmple.o(.text)
+    __scatterload                            0x00000941   Thumb Code    38  init.o(.text)
+    __scatterload_rt2                        0x00000941   Thumb Code     0  init.o(.text)
+    ADC_IRQHandler                           0x00000971   Thumb Code     2  interrupts_cw32l010.o(.text.ADC_IRQHandler)
+    ATIM_IRQHandler                          0x00000973   Thumb Code     2  interrupts_cw32l010.o(.text.ATIM_IRQHandler)
+    AutoBaudRate                             0x00000975   Thumb Code   128  main.o(.text.AutoBaudRate)
+    BTIM1_IRQHandler                         0x00000a01   Thumb Code     2  interrupts_cw32l010.o(.text.BTIM1_IRQHandler)
+    BTIM2_IRQHandler                         0x00000a03   Thumb Code     2  interrupts_cw32l010.o(.text.BTIM2_IRQHandler)
+    BTIM3_IRQHandler                         0x00000a05   Thumb Code     2  interrupts_cw32l010.o(.text.BTIM3_IRQHandler)
+    CLKFAULT_IRQHandler                      0x00000a07   Thumb Code     2  interrupts_cw32l010.o(.text.CLKFAULT_IRQHandler)
+    FLASHRAM_IRQHandler                      0x00000a09   Thumb Code     2  interrupts_cw32l010.o(.text.FLASHRAM_IRQHandler)
+    GPIOA_IRQHandler                         0x00000a0b   Thumb Code     2  interrupts_cw32l010.o(.text.GPIOA_IRQHandler)
+    GPIOB_IRQHandler                         0x00000a0d   Thumb Code     2  interrupts_cw32l010.o(.text.GPIOB_IRQHandler)
+    GPIO_Configuration                       0x00000a11   Thumb Code    96  main.o(.text.GPIO_Configuration)
+    GPIO_Init                                0x00000a75   Thumb Code   292  cw32l010_gpio.o(.text.GPIO_Init)
+    GPIO_WritePin                            0x00000ba5   Thumb Code    44  cw32l010_gpio.o(.text.GPIO_WritePin)
+    GTIM1_IRQHandler                         0x00000bd1   Thumb Code     2  interrupts_cw32l010.o(.text.GTIM1_IRQHandler)
+    GTIM_Configuration                       0x00000bd5   Thumb Code   108  main.o(.text.GTIM_Configuration)
+    HardFault_Handler                        0x00000c5d   Thumb Code     4  interrupts_cw32l010.o(.text.HardFault_Handler)
+    I2C1_IRQHandler                          0x00000c61   Thumb Code     2  interrupts_cw32l010.o(.text.I2C1_IRQHandler)
+    LPTIM_IRQHandler                         0x00000c63   Thumb Code     2  interrupts_cw32l010.o(.text.LPTIM_IRQHandler)
+    LVD_IRQHandler                           0x00000c65   Thumb Code     2  interrupts_cw32l010.o(.text.LVD_IRQHandler)
+    NMI_Handler                              0x00000c67   Thumb Code     2  interrupts_cw32l010.o(.text.NMI_Handler)
+    NVIC_Configuration                       0x00000c69   Thumb Code    24  main.o(.text.NVIC_Configuration)
+    PendSV_Handler                           0x00000c81   Thumb Code     2  interrupts_cw32l010.o(.text.PendSV_Handler)
+    RCC_Configuration                        0x00000c83   Thumb Code    34  main.o(.text.RCC_Configuration)
+    RTC_IRQHandler                           0x00000ca5   Thumb Code     2  interrupts_cw32l010.o(.text.RTC_IRQHandler)
+    SPI1_IRQHandler                          0x00000ca7   Thumb Code     2  interrupts_cw32l010.o(.text.SPI1_IRQHandler)
+    SVC_Handler                              0x00000ca9   Thumb Code     2  interrupts_cw32l010.o(.text.SVC_Handler)
+    SYSCTRL_AHBPeriphClk_Enable              0x00000cad   Thumb Code    88  cw32l010_sysctrl.o(.text.SYSCTRL_AHBPeriphClk_Enable)
+    SYSCTRL_APBPeriphClk_Enable1             0x00000d0d   Thumb Code    88  cw32l010_sysctrl.o(.text.SYSCTRL_APBPeriphClk_Enable1)
+    SYSCTRL_HSI_Enable                       0x00000d71   Thumb Code   356  cw32l010_sysctrl.o(.text.SYSCTRL_HSI_Enable)
+    SYSCTRL_IRQHandler                       0x00000ef1   Thumb Code     2  interrupts_cw32l010.o(.text.SYSCTRL_IRQHandler)
+    SystemCoreClockUpdate                    0x00000ef5   Thumb Code     8  system_cw32l010.o(.text.SystemCoreClockUpdate)
+    SystemInit                               0x00000f05   Thumb Code    48  system_cw32l010.o(.text.SystemInit)
+    UART1_IRQHandler                         0x00000f55   Thumb Code     2  interrupts_cw32l010.o(.text.UART1_IRQHandler)
+    UART2_IRQHandler                         0x00000f59   Thumb Code    56  interrupts_cw32l010.o(.text.UART2_IRQHandler)
+    UART_ClearITPendingBit                   0x00000f91   Thumb Code    96  cw32l010_uart.o(.text.UART_ClearITPendingBit)
+    UART_Configuration                       0x00000ff5   Thumb Code    56  main.o(.text.UART_Configuration)
+    UART_GetFlagStatus                       0x00001031   Thumb Code    96  cw32l010_uart.o(.text.UART_GetFlagStatus)
+    UART_GetITStatus                         0x00001091   Thumb Code   100  cw32l010_uart.o(.text.UART_GetITStatus)
+    UART_ITConfig                            0x000010f5   Thumb Code   160  cw32l010_uart.o(.text.UART_ITConfig)
+    UART_Init                                0x000011a5   Thumb Code   948  cw32l010_uart.o(.text.UART_Init)
+    UART_ReceiveData_8bit                    0x00001579   Thumb Code    48  cw32l010_uart.o(.text.UART_ReceiveData_8bit)
+    UART_SendData_8bit                       0x000015b5   Thumb Code    76  cw32l010_uart.o(.text.UART_SendData_8bit)
+    VC1_IRQHandler                           0x00001609   Thumb Code     2  interrupts_cw32l010.o(.text.VC1_IRQHandler)
+    VC2_IRQHandler                           0x0000160b   Thumb Code     2  interrupts_cw32l010.o(.text.VC2_IRQHandler)
+    WDT_IRQHandler                           0x0000160d   Thumb Code     2  interrupts_cw32l010.o(.text.WDT_IRQHandler)
+    __retarget_putchar                       0x000016c1   Thumb Code    40  main.o(.text.__retarget_putchar)
+    assert_failed                            0x000016e9   Thumb Code    10  main.o(.text.assert_failed)
+    fputc                                    0x000016f3   Thumb Code    18  retarget.o(.text.fputc)
+    main                                     0x00001705   Thumb Code    80  main.o(.text.main)
+    __0printf                                0x00001769   Thumb Code    24  printfa.o(i.__0printf)
+    __1printf                                0x00001769   Thumb Code     0  printfa.o(i.__0printf)
+    __2printf                                0x00001769   Thumb Code     0  printfa.o(i.__0printf)
+    __c89printf                              0x00001769   Thumb Code     0  printfa.o(i.__0printf)
+    printf                                   0x00001769   Thumb Code     0  printfa.o(i.__0printf)
+    __ARM_clz                                0x00001789   Thumb Code    46  depilogue.o(i.__ARM_clz)
+    __scatterload_copy                       0x000017b7   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x000017c5   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x000017c7   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    Region$$Table$$Base                      0x00002130   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x00002150   Number         0  anon$$obj.o(Region$$Table)
+    __stdout                                 0x20000000   Data           4  stdout.o(.data)
+    SystemCoreClock                          0x20000004   Data           4  system_cw32l010.o(.data.SystemCoreClock)
+    __initial_sp                             0x20000408   Data           0  startup_cw32l010.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x000000c1
+
+  Load Region LR_IROM1 (Base: 0x00000000, Size: 0x00002158, Max: 0x00010000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Exec base: 0x00000000, Load base: 0x00000000, Size: 0x00002150, Max: 0x00010000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00000000   0x00000000   0x000000c0   Data   RO            3    RESET               startup_cw32l010.o
+    0x000000c0   0x000000c0   0x00000000   Code   RO          387  * .ARM.Collect$$$$00000000  mc_p.l(entry.o)
+    0x000000c0   0x000000c0   0x00000004   Code   RO          442    .ARM.Collect$$$$00000001  mc_p.l(entry2.o)
+    0x000000c4   0x000000c4   0x00000004   Code   RO          445    .ARM.Collect$$$$00000004  mc_p.l(entry5.o)
+    0x000000c8   0x000000c8   0x00000000   Code   RO          447    .ARM.Collect$$$$00000008  mc_p.l(entry7b.o)
+    0x000000c8   0x000000c8   0x00000000   Code   RO          449    .ARM.Collect$$$$0000000A  mc_p.l(entry8b.o)
+    0x000000c8   0x000000c8   0x00000008   Code   RO          450    .ARM.Collect$$$$0000000B  mc_p.l(entry9a.o)
+    0x000000d0   0x000000d0   0x00000000   Code   RO          452    .ARM.Collect$$$$0000000D  mc_p.l(entry10a.o)
+    0x000000d0   0x000000d0   0x00000000   Code   RO          454    .ARM.Collect$$$$0000000F  mc_p.l(entry11a.o)
+    0x000000d0   0x000000d0   0x00000004   Code   RO          443    .ARM.Collect$$$$00002712  mc_p.l(entry2.o)
+    0x000000d4   0x000000d4   0x00000028   Code   RO            4    .text               startup_cw32l010.o
+    0x000000fc   0x000000fc   0x00000060   Code   RO          394    .text               mc_p.l(uldiv.o)
+    0x0000015c   0x0000015c   0x000000b2   Code   RO          424    .text               mf_p.l(fadd.o)
+    0x0000020e   0x0000020e   0x0000007a   Code   RO          426    .text               mf_p.l(fmul.o)
+    0x00000288   0x00000288   0x0000007c   Code   RO          428    .text               mf_p.l(fdiv.o)
+    0x00000304   0x00000304   0x00000164   Code   RO          430    .text               mf_p.l(dadd.o)
+    0x00000468   0x00000468   0x00000016   Code   RO          432    .text               mf_p.l(fflti.o)
+    0x0000047e   0x0000047e   0x0000000e   Code   RO          434    .text               mf_p.l(ffltui.o)
+    0x0000048c   0x0000048c   0x00000032   Code   RO          436    .text               mf_p.l(ffixi.o)
+    0x000004be   0x000004be   0x00000002   PAD
+    0x000004c0   0x000004c0   0x00000048   Code   RO          438    .text               mf_p.l(dfixi.o)
+    0x00000508   0x00000508   0x00000028   Code   RO          440    .text               mf_p.l(f2d.o)
+    0x00000530   0x00000530   0x0000003e   Code   RO          459    .text               mc_p.l(uidiv_div0.o)
+    0x0000056e   0x0000056e   0x00000020   Code   RO          465    .text               mc_p.l(llshl.o)
+    0x0000058e   0x0000058e   0x00000022   Code   RO          467    .text               mc_p.l(llushr.o)
+    0x000005b0   0x000005b0   0x00000026   Code   RO          469    .text               mc_p.l(llsshr.o)
+    0x000005d6   0x000005d6   0x00000000   Code   RO          471    .text               mc_p.l(iusefp.o)
+    0x000005d6   0x000005d6   0x00000082   Code   RO          472    .text               mf_p.l(fepilogue.o)
+    0x00000658   0x00000658   0x000000be   Code   RO          474    .text               mf_p.l(depilogue.o)
+    0x00000716   0x00000716   0x00000002   PAD
+    0x00000718   0x00000718   0x000000d0   Code   RO          478    .text               mf_p.l(dmul.o)
+    0x000007e8   0x000007e8   0x000000f0   Code   RO          480    .text               mf_p.l(ddiv.o)
+    0x000008d8   0x000008d8   0x00000040   Code   RO          482    .text               mf_p.l(dfixul.o)
+    0x00000918   0x00000918   0x00000028   Code   RO          484    .text               mf_p.l(cdrcmple.o)
+    0x00000940   0x00000940   0x00000030   Code   RO          486    .text               mc_p.l(init.o)
+    0x00000970   0x00000970   0x00000002   Code   RO           80    .text.ADC_IRQHandler  interrupts_cw32l010.o
+    0x00000972   0x00000972   0x00000002   Code   RO           82    .text.ATIM_IRQHandler  interrupts_cw32l010.o
+    0x00000974   0x00000974   0x0000008c   Code   RO           37    .text.AutoBaudRate  main.o
+    0x00000a00   0x00000a00   0x00000002   Code   RO           92    .text.BTIM1_IRQHandler  interrupts_cw32l010.o
+    0x00000a02   0x00000a02   0x00000002   Code   RO           94    .text.BTIM2_IRQHandler  interrupts_cw32l010.o
+    0x00000a04   0x00000a04   0x00000002   Code   RO           96    .text.BTIM3_IRQHandler  interrupts_cw32l010.o
+    0x00000a06   0x00000a06   0x00000002   Code   RO          106    .text.CLKFAULT_IRQHandler  interrupts_cw32l010.o
+    0x00000a08   0x00000a08   0x00000002   Code   RO           72    .text.FLASHRAM_IRQHandler  interrupts_cw32l010.o
+    0x00000a0a   0x00000a0a   0x00000002   Code   RO           76    .text.GPIOA_IRQHandler  interrupts_cw32l010.o
+    0x00000a0c   0x00000a0c   0x00000002   Code   RO           78    .text.GPIOB_IRQHandler  interrupts_cw32l010.o
+    0x00000a0e   0x00000a0e   0x00000002   PAD
+    0x00000a10   0x00000a10   0x00000064   Code   RO           29    .text.GPIO_Configuration  main.o
+    0x00000a74   0x00000a74   0x00000130   Code   RO          266    .text.GPIO_Init     cw32l010_gpio.o
+    0x00000ba4   0x00000ba4   0x0000002c   Code   RO          272    .text.GPIO_WritePin  cw32l010_gpio.o
+    0x00000bd0   0x00000bd0   0x00000002   Code   RO           88    .text.GTIM1_IRQHandler  interrupts_cw32l010.o
+    0x00000bd2   0x00000bd2   0x00000002   PAD
+    0x00000bd4   0x00000bd4   0x00000088   Code   RO           33    .text.GTIM_Configuration  main.o
+    0x00000c5c   0x00000c5c   0x00000004   Code   RO           60    .text.HardFault_Handler  interrupts_cw32l010.o
+    0x00000c60   0x00000c60   0x00000002   Code   RO           98    .text.I2C1_IRQHandler  interrupts_cw32l010.o
+    0x00000c62   0x00000c62   0x00000002   Code   RO           90    .text.LPTIM_IRQHandler  interrupts_cw32l010.o
+    0x00000c64   0x00000c64   0x00000002   Code   RO           68    .text.LVD_IRQHandler  interrupts_cw32l010.o
+    0x00000c66   0x00000c66   0x00000002   Code   RO           58    .text.NMI_Handler   interrupts_cw32l010.o
+    0x00000c68   0x00000c68   0x00000018   Code   RO           35    .text.NVIC_Configuration  main.o
+    0x00000c80   0x00000c80   0x00000002   Code   RO           64    .text.PendSV_Handler  interrupts_cw32l010.o
+    0x00000c82   0x00000c82   0x00000022   Code   RO           27    .text.RCC_Configuration  main.o
+    0x00000ca4   0x00000ca4   0x00000002   Code   RO           70    .text.RTC_IRQHandler  interrupts_cw32l010.o
+    0x00000ca6   0x00000ca6   0x00000002   Code   RO          100    .text.SPI1_IRQHandler  interrupts_cw32l010.o
+    0x00000ca8   0x00000ca8   0x00000002   Code   RO           62    .text.SVC_Handler   interrupts_cw32l010.o
+    0x00000caa   0x00000caa   0x00000002   PAD
+    0x00000cac   0x00000cac   0x00000060   Code   RO          171    .text.SYSCTRL_AHBPeriphClk_Enable  cw32l010_sysctrl.o
+    0x00000d0c   0x00000d0c   0x00000064   Code   RO          173    .text.SYSCTRL_APBPeriphClk_Enable1  cw32l010_sysctrl.o
+    0x00000d70   0x00000d70   0x00000180   Code   RO          139    .text.SYSCTRL_HSI_Enable  cw32l010_sysctrl.o
+    0x00000ef0   0x00000ef0   0x00000002   Code   RO           74    .text.SYSCTRL_IRQHandler  interrupts_cw32l010.o
+    0x00000ef2   0x00000ef2   0x00000002   PAD
+    0x00000ef4   0x00000ef4   0x00000010   Code   RO           11    .text.SystemCoreClockUpdate  system_cw32l010.o
+    0x00000f04   0x00000f04   0x00000050   Code   RO           13    .text.SystemInit    system_cw32l010.o
+    0x00000f54   0x00000f54   0x00000002   Code   RO          102    .text.UART1_IRQHandler  interrupts_cw32l010.o
+    0x00000f56   0x00000f56   0x00000002   PAD
+    0x00000f58   0x00000f58   0x00000038   Code   RO          104    .text.UART2_IRQHandler  interrupts_cw32l010.o
+    0x00000f90   0x00000f90   0x00000064   Code   RO          236    .text.UART_ClearITPendingBit  cw32l010_uart.o
+    0x00000ff4   0x00000ff4   0x0000003c   Code   RO           31    .text.UART_Configuration  main.o
+    0x00001030   0x00001030   0x00000060   Code   RO          214    .text.UART_GetFlagStatus  cw32l010_uart.o
+    0x00001090   0x00001090   0x00000064   Code   RO          234    .text.UART_GetITStatus  cw32l010_uart.o
+    0x000010f4   0x000010f4   0x000000b0   Code   RO          232    .text.UART_ITConfig  cw32l010_uart.o
+    0x000011a4   0x000011a4   0x000003d4   Code   RO          220    .text.UART_Init     cw32l010_uart.o
+    0x00001578   0x00001578   0x0000003c   Code   RO          218    .text.UART_ReceiveData_8bit  cw32l010_uart.o
+    0x000015b4   0x000015b4   0x00000054   Code   RO          210    .text.UART_SendData_8bit  cw32l010_uart.o
+    0x00001608   0x00001608   0x00000002   Code   RO           84    .text.VC1_IRQHandler  interrupts_cw32l010.o
+    0x0000160a   0x0000160a   0x00000002   Code   RO           86    .text.VC2_IRQHandler  interrupts_cw32l010.o
+    0x0000160c   0x0000160c   0x00000002   Code   RO           66    .text.WDT_IRQHandler  interrupts_cw32l010.o
+    0x0000160e   0x0000160e   0x00000002   PAD
+    0x00001610   0x00001610   0x0000002c   Code   RO           41    .text.__NVIC_EnableIRQ  main.o
+    0x0000163c   0x0000163c   0x00000084   Code   RO           39    .text.__NVIC_SetPriority  main.o
+    0x000016c0   0x000016c0   0x00000028   Code   RO           43    .text.__retarget_putchar  main.o
+    0x000016e8   0x000016e8   0x0000000a   Code   RO           47    .text.assert_failed  main.o
+    0x000016f2   0x000016f2   0x00000012   Code   RO          377    .text.fputc         retarget.o
+    0x00001704   0x00001704   0x00000064   Code   RO           25    .text.main          main.o
+    0x00001768   0x00001768   0x00000020   Code   RO          397    i.__0printf         mc_p.l(printfa.o)
+    0x00001788   0x00001788   0x0000002e   Code   RO          476    i.__ARM_clz         mf_p.l(depilogue.o)
+    0x000017b6   0x000017b6   0x0000000e   Code   RO          490    i.__scatterload_copy  mc_p.l(handlers.o)
+    0x000017c4   0x000017c4   0x00000002   Code   RO          491    i.__scatterload_null  mc_p.l(handlers.o)
+    0x000017c6   0x000017c6   0x0000000e   Code   RO          492    i.__scatterload_zeroinit  mc_p.l(handlers.o)
+    0x000017d4   0x000017d4   0x00000174   Code   RO          404    i._fp_digits        mc_p.l(printfa.o)
+    0x00001948   0x00001948   0x000006ec   Code   RO          405    i._printf_core      mc_p.l(printfa.o)
+    0x00002034   0x00002034   0x00000020   Code   RO          406    i._printf_post_padding  mc_p.l(printfa.o)
+    0x00002054   0x00002054   0x0000002c   Code   RO          407    i._printf_pre_padding  mc_p.l(printfa.o)
+    0x00002080   0x00002080   0x00000056   Data   RO           49    .rodata.str1.1      main.o
+    0x000020d6   0x000020d6   0x0000002d   Data   RO          200    .rodata.str1.1      cw32l010_sysctrl.o
+    0x00002103   0x00002103   0x0000002a   Data   RO          258    .rodata.str1.1      cw32l010_uart.o
+    0x0000212d   0x0000212d   0x00000003   PAD
+    0x00002130   0x00002130   0x00000020   Data   RO          489    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20000000, Load base: 0x00002150, Size: 0x00000408, Max: 0x00001000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20000000   0x00002150   0x00000004   Data   RW          456    .data               mc_p.l(stdout.o)
+    0x20000004   0x00002154   0x00000004   Data   RW           17    .data.SystemCoreClock  system_cw32l010.o
+    0x20000008        -       0x00000400   Zero   RW            1    STACK               startup_cw32l010.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+       348         12          0          0          0       9494   cw32l010_gpio.o
+       580         48         45          0          0      15892   cw32l010_sysctrl.o
+      1596         72         42          0          0      12082   cw32l010_uart.o
+       106          0          0          0          0       5245   interrupts_cw32l010.o
+       820         80         86          0          0      17691   main.o
+        18          0          0          0          0       1076   retarget.o
+        40         14        192          0       1024        736   startup_cw32l010.o
+        96         40          0          4          0       4775   system_cw32l010.o
+
+    ----------------------------------------------------------------------
+      3616        266        400          4       1024      66991   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        12          0          3          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        30          0          0          0          0          0   handlers.o
+        48         10          0          0          0         68   init.o
+         0          0          0          0          0          0   iusefp.o
+        32          0          0          0          0         68   llshl.o
+        38          0          0          0          0         68   llsshr.o
+        34          0          0          0          0         68   llushr.o
+      2252         98          0          0          0        412   printfa.o
+         0          0          0          4          0          0   stdout.o
+        62          0          0          0          0         72   uidiv_div0.o
+        96          0          0          0          0         84   uldiv.o
+        40          2          0          0          0         68   cdrcmple.o
+       356          4          0          0          0        140   dadd.o
+       240          6          0          0          0         84   ddiv.o
+       236          0          0          0          0        216   depilogue.o
+        72         10          0          0          0         72   dfixi.o
+        64         10          0          0          0         68   dfixul.o
+       208          6          0          0          0         88   dmul.o
+        40          0          0          0          0         60   f2d.o
+       178          0          0          0          0        108   fadd.o
+       124          0          0          0          0         72   fdiv.o
+       130          0          0          0          0        144   fepilogue.o
+        50          0          0          0          0         60   ffixi.o
+        22          0          0          0          0         68   fflti.o
+        14          0          0          0          0         68   ffltui.o
+       122          0          0          0          0         72   fmul.o
+
+    ----------------------------------------------------------------------
+      4512        154          0          4          0       2228   Library Totals
+         4          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+      2612        116          0          4          0        840   mc_p.l
+      1896         38          0          0          0       1388   mf_p.l
+
+    ----------------------------------------------------------------------
+      4512        154          0          4          0       2228   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+      8128        420        400          8       1024      68143   Grand Totals
+      8128        420        400          8       1024      68143   ELF Image Totals
+      8128        420        400          8          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                 8528 (   8.33kB)
+    Total RW  Size (RW Data + ZI Data)              1032 (   1.01kB)
+    Total ROM Size (Code + RO Data + RW Data)       8536 (   8.34kB)
+
+==============================================================================
+
